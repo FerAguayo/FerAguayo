@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫Hi, Fernando here!:
 🍳 Former Chef & Hospitality Manager → Now Junior Full Stack Developer in training<br>🔭 Currently learning Python, JavaScript, HTML5, CSS and React<br>🎯 Looking for my first junior developer opportunity<br>🔐 Into cybersecurity, programming and continuous learning<br>🖨️ Ask me about my hobbies (3D printing & designing)<br>⚡ Fun fact: I love cinema, animation and videogames
 
 
